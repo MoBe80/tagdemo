@@ -50,8 +50,8 @@
         <!-- Tag-Wolke -->
         <div class="card mb-4">
             <div class="card-header">
-                <h3>Tag-Wolke</h3>
-                <small class="text-muted">Klicken Sie auf Tags, um sie zur Suche hinzuzufügen</small>
+                <h3>Tags</h3>
+                <small class="text-muted">Klicken Sie auf Tags, um sie zur Suche hinzuzufügen oder zu entfernen</small>
             </div>
             <div class="card-body">
                 <!-- Tag-Filter -->
@@ -59,9 +59,9 @@
                     <div class="d-flex justify-content-between align-items-center mb-2">
                         <label for="tag-filter" class="form-label mb-0">Tags in der Wolke filtern</label>
                         <div class="form-check form-switch">
-                            <input class="form-check-input" type="checkbox" id="dynamic-tag-filter" title="Wenn aktiviert: Tag-Wolke zeigt nur Tags aus den aktuellen Suchergebnissen">
+                            <input class="form-check-input" type="checkbox" id="dynamic-tag-filter" checked title="Wenn aktiviert: Tag-Wolke zeigt nur Tags aus den aktuellen Suchergebnissen">
                             <label class="form-check-label" for="dynamic-tag-filter">
-                                <small>Nur Ergebnis-Tags anzeigen</small>
+                                <small>Nur relevante Tags anzeigen</small>
                             </label>
                         </div>
                     </div>
@@ -70,14 +70,6 @@
                         <button id="clear-all" class="clear-input-btn" title="Filter und Suche zurücksetzen">
                             <i class="bi bi-x"></i>
                         </button>
-                    </div>
-                </div>
-                
-                <!-- Aktive Tags Anzeige -->
-                <div id="active-tags-display" class="mb-3" style="display: none;">
-                    <label class="form-label fw-bold">Aktive Tags:</label>
-                    <div id="active-tags-list" class="d-flex flex-wrap gap-1">
-                        <!-- Aktive Tags werden hier angezeigt -->
                     </div>
                 </div>
                 
@@ -106,7 +98,7 @@
         <div class="card">
             <div class="card-header">
                 <h3>Tag-Verwaltung</h3>
-                <small class="text-muted">Neue Einträge erstellen oder Tags zu bestehenden hinzufügen</small>
+                <small class="text-muted">Neue Einträge erstellen oder Tags zu bestehenden hinzufügen (nur temporär)</small>
             </div>
             <div class="card-body">
                 <div class="row">

@@ -12,7 +12,7 @@ class TagCloudApp {
         this.currentEditingItem = null;
         this.tagFilter = ''; // Filter für Tag-Wolke
         this.visibleTags = []; // Gefilterte Tags für Anzeige
-        this.dynamicTagFilter = false; // Dynamische Tag-Filterung basierend auf Ergebnissen
+        this.dynamicTagFilter = true; // Dynamische Tag-Filterung basierend auf Ergebnissen
         
         this.init();
     }
@@ -30,6 +30,17 @@ class TagCloudApp {
     getTagFrequency() {
         const frequency = {};
         this.data.forEach(item => {
+            item.tags.forEach(tag => {
+                frequency[tag] = (frequency[tag] || 0) + 1;
+            });
+        });
+        return frequency;
+    }
+
+    // Häufigkeit der Tags aus aktuellen Ergebnissen berechnen (für dynamische Filterung)
+    getTagFrequencyFromResults() {
+        const frequency = {};
+        this.filteredResults.forEach(item => {
             item.tags.forEach(tag => {
                 frequency[tag] = (frequency[tag] || 0) + 1;
             });
@@ -55,7 +66,6 @@ class TagCloudApp {
             this.initDataSourceSelector();
             this.renderTagCloud();
             this.renderResults();
-            this.renderActiveTags();
             this.setupEventListeners();
             this.initSelect2();
             this.initTagFilter();
@@ -292,12 +302,11 @@ class TagCloudApp {
             this.filteredResults = [...this.data];
             this.tagFilter = '';
             this.visibleTags = [...this.allTags];
-            this.dynamicTagFilter = false;
+            this.dynamicTagFilter = true;
 
             // UI aktualisieren
             this.renderTagCloud();
             this.renderResults();
-            this.renderActiveTags();
             this.updateSelect2Options();
             this.updateLabelSuggestions();
             this.updateDataSourceInfo();
@@ -307,7 +316,7 @@ class TagCloudApp {
             document.querySelector('.tag-filter-input-wrapper').classList.remove('has-content');
             
             // Dynamischen Filter Switch zurücksetzen
-            document.getElementById('dynamic-tag-filter').checked = false;
+            document.getElementById('dynamic-tag-filter').checked = true;
 
             console.log(`Datenquelle "${this.currentDataSource.name}" erfolgreich geladen (${this.data.length} Einträge)`);
 
@@ -348,8 +357,9 @@ class TagCloudApp {
     // Tag-Wolke rendern
     renderTagCloud() {
         const tagCloud = document.getElementById('tag-cloud');
-        const frequency = this.getTagFrequency();
-        const maxFreq = Math.max(...Object.values(frequency));
+        // Häufigkeit basierend auf dynamischem Filter berechnen
+        const frequency = this.dynamicTagFilter ? this.getTagFrequencyFromResults() : this.getTagFrequency();
+        const maxFreq = Object.keys(frequency).length > 0 ? Math.max(...Object.values(frequency)) : 1;
         
         tagCloud.innerHTML = '';
         
@@ -359,16 +369,10 @@ class TagCloudApp {
             return;
         }
         
-        // Gefilterte Tags shuffeln für bessere Optik, aber Konsistenz bei gleicher Filterung
-        const shuffledTags = [...this.visibleTags].sort((a, b) => {
-            // Aktive Tags zuerst zeigen
-            if (this.activeTags.has(a) && !this.activeTags.has(b)) return -1;
-            if (!this.activeTags.has(a) && this.activeTags.has(b)) return 1;
-            // Dann alphabetisch
-            return a.localeCompare(b);
-        });
+        // Tags in ihrer ursprünglichen Position belassen (alphabetisch sortiert)
+        const sortedTags = [...this.visibleTags].sort((a, b) => a.localeCompare(b));
         
-        shuffledTags.forEach(tag => {
+        sortedTags.forEach(tag => {
             const tagElement = document.createElement('span');
             tagElement.className = 'tag-item';
             tagElement.textContent = tag;
@@ -437,7 +441,9 @@ class TagCloudApp {
         const tagsContainer = document.createElement('div');
         tagsContainer.className = 'result-tags';
         
-        item.tags.forEach(tag => {
+        // Tags alphabetisch sortiert anzeigen
+        const sortedTags = [...item.tags].sort((a, b) => a.localeCompare(b));
+        sortedTags.forEach(tag => {
             const tagSpan = document.createElement('span');
             tagSpan.className = 'result-tag clickable-tag';
             tagSpan.textContent = tag;
@@ -492,35 +498,7 @@ class TagCloudApp {
         this.renderTagCloud();
     }
 
-    // Aktive Tags anzeigen
-    renderActiveTags() {
-        const activeTagsDisplay = document.getElementById('active-tags-display');
-        const activeTagsList = document.getElementById('active-tags-list');
-        
-        if (this.activeTags.size === 0) {
-            activeTagsDisplay.style.display = 'none';
-            return;
-        }
-        
-        activeTagsDisplay.style.display = 'block';
-        activeTagsList.innerHTML = '';
-        
-        this.activeTags.forEach(tag => {
-            const tagElement = document.createElement('span');
-            tagElement.className = 'badge bg-primary me-1 mb-1 active-tag-badge';
-            tagElement.innerHTML = `${tag} <span class="remove-tag-x" data-tag="${tag}">×</span>`;
-            tagElement.title = `Klicken Sie auf × um "${tag}" zu entfernen`;
-            
-            // Event-Handler für das X
-            const removeBtn = tagElement.querySelector('.remove-tag-x');
-            removeBtn.onclick = (e) => {
-                e.stopPropagation();
-                this.removeTagFromSearch(tag);
-            };
-            
-            activeTagsList.appendChild(tagElement);
-        });
-    }
+
 
     // Inline-Bearbeitungsformular erstellen
     createInlineEditForm(item) {
@@ -600,14 +578,12 @@ class TagCloudApp {
     // Tag zur Suche hinzufügen
     addTagToSearch(tag) {
         this.activeTags.add(tag);
-        this.renderActiveTags();
         this.performSearch();
     }
 
     // Tag aus Suche entfernen
     removeTagFromSearch(tag) {
         this.activeTags.delete(tag);
-        this.renderActiveTags();
         this.performSearch();
     }
 
@@ -648,11 +624,10 @@ class TagCloudApp {
             this.activeTags.clear();
             
             // Dynamischen Filter ebenfalls zurücksetzen
-            this.dynamicTagFilter = false;
-            document.getElementById('dynamic-tag-filter').checked = false;
+            this.dynamicTagFilter = true;
+            document.getElementById('dynamic-tag-filter').checked = true;
             
             this.applyTagFilter('');
-            this.renderActiveTags();
             this.performSearch();
         });
 
