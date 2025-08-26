@@ -1,0 +1,619 @@
+/* Tag-Wolke Styles */
+.tag-cloud {
+    text-align: center;
+    padding: 20px;
+    min-height: 200px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.tag-item {
+    display: inline-block;
+    margin: 4px 8px;
+    padding: 6px 12px;
+    background: #e9ecef;
+    border: 1px solid #dee2e6;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    user-select: none;
+}
+
+.tag-item:hover {
+    background: #007bff;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.tag-item.active {
+    background: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+/* Tag-Größen für die Wolke */
+.tag-size-1 { font-size: 0.8em; }
+.tag-size-2 { font-size: 0.9em; }
+.tag-size-3 { font-size: 1.0em; }
+.tag-size-4 { font-size: 1.1em; }
+.tag-size-5 { font-size: 1.2em; }
+.tag-size-6 { font-size: 1.4em; }
+
+/* Tag-Filter Sektion */
+.tag-filter-section {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+/* Dynamischer Filter Switch */
+.form-check-input:checked {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.form-check-input:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-check-label small {
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.tag-filter-section .form-label {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #495057;
+}
+
+#tag-filter {
+    border: 2px solid #e9ecef;
+    transition: border-color 0.2s ease;
+}
+
+#tag-filter:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Tag-Filter Input mit X-Button */
+.tag-filter-input-wrapper {
+    position: relative;
+}
+
+.clear-input-btn {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #6c757d;
+    font-size: 1.1em;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.clear-input-btn:hover {
+    background: #e9ecef;
+    color: #495057;
+}
+
+.clear-input-btn:active {
+    background: #dee2e6;
+    transform: translateY(-50%) scale(0.95);
+}
+
+/* X-Button nur anzeigen wenn Inhalt vorhanden */
+.tag-filter-input-wrapper:hover .clear-input-btn,
+.tag-filter-input-wrapper:focus-within .clear-input-btn {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* X-Button sichtbar machen wenn Input nicht leer ist */
+.tag-filter-input-wrapper.has-content .clear-input-btn {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Padding für Input, um Platz für X-Button zu schaffen */
+.tag-filter-input-wrapper input {
+    padding-right: 40px;
+}
+
+/* Aktive Tags Anzeige */
+#active-tags-display {
+    background: #e3f2fd;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bbdefb;
+}
+
+.active-tag-badge {
+    position: relative;
+    padding: 6px 20px 6px 10px;
+    font-size: 0.9em;
+    cursor: default;
+    user-select: none;
+}
+
+.remove-tag-x {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-weight: bold;
+    width: 16px;
+    height: 16px;
+    line-height: 14px;
+    text-align: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    font-size: 12px;
+    transition: background-color 0.2s ease;
+}
+
+.remove-tag-x:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* Search Field Focus-Verbesserungen */
+.select2-container--default .select2-search--inline .select2-search__field {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.select2-container--default .select2-search--inline .select2-search__field:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Tag-Auswahl Animation */
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    transition: all 0.2s ease;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice:hover {
+    transform: scale(1.05);
+}
+
+/* Verbesserte Platzhalter-Styling */
+.select2-container--default .select2-selection--multiple .select2-selection__placeholder {
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* Focus-Zustand für bessere Tastatur-Navigation */
+.select2-container--default.select2-container--focus .select2-selection--multiple {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Label-Input mit Autocomplete */
+#label-input {
+    position: relative;
+}
+
+#label-input:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Autocomplete Dropdown-Styling */
+datalist {
+    display: none;
+}
+
+/* Tag-Verwaltung Button */
+#add-tags {
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+#add-tags:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+#add-tags i {
+    margin-right: 5px;
+}
+
+/* Inline Edit Formulare */
+.edit-view {
+    margin-top: 10px;
+}
+
+.inline-edit-form {
+    background: #f8f9fa !important;
+    border: 2px solid #007bff !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.15);
+    animation: slideDown 0.3s ease;
+}
+
+.inline-edit-form .form-label {
+    font-size: 0.9em;
+    margin-bottom: 0.4rem;
+    color: #495057;
+}
+
+.inline-edit-form .form-control,
+.inline-edit-form .form-select {
+    font-size: 0.9em;
+    border: 1px solid #ced4da;
+}
+
+.inline-edit-form .form-control:focus,
+.inline-edit-form .form-select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.inline-edit-form .btn {
+    font-size: 0.85em;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.inline-edit-form .save-edit-btn {
+    background: #28a745;
+    border-color: #28a745;
+    color: white;
+}
+
+.inline-edit-form .save-edit-btn:hover {
+    background: #218838;
+    border-color: #1e7e34;
+    transform: translateY(-1px);
+}
+
+.inline-edit-form .cancel-edit-btn {
+    background: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}
+
+.inline-edit-form .cancel-edit-btn:hover {
+    background: #5a6268;
+    border-color: #545b62;
+}
+
+/* Animation für Inline-Edit */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+        max-height: 0;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        max-height: 300px;
+    }
+}
+
+/* Select2 in Inline Forms */
+.inline-edit-form .select2-container {
+    width: 100% !important;
+}
+
+.inline-edit-form .select2-container .select2-selection--multiple {
+    min-height: 36px;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+}
+
+.inline-edit-form .select2-container .select2-selection--multiple:focus-within {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Result Item Hover für bessere Erkennbarkeit */
+.result-item:hover .btn-outline-primary {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* Normal View verstecken wenn Edit aktiv */
+.result-item .normal-view {
+    transition: opacity 0.2s ease;
+}
+
+/* Gap zwischen Buttons */
+.d-flex.gap-2 {
+    gap: 0.5rem !important;
+}
+
+/* Ergebnisse */
+.results {
+    /* Kein Scrolling - alle Einträge werden angezeigt */
+}
+
+.result-item {
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: white;
+    transition: box-shadow 0.3s ease;
+}
+
+.result-item:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.result-item h5 {
+    margin-bottom: 8px;
+    color: #495057;
+}
+
+.result-tags {
+    margin-top: 8px;
+}
+
+.result-tag {
+    display: inline-block;
+    margin: 2px 4px;
+    padding: 2px 8px;
+    background: #e9ecef;
+    border-radius: 12px;
+    font-size: 0.8em;
+    color: #6c757d;
+}
+
+.result-tag.matched {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Klickbare Tags in Ergebnissen */
+.result-tag.clickable-tag {
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    position: relative;
+    border: 1px solid transparent;
+}
+
+.result-tag.clickable-tag:not(.matched) {
+    border: 1px dashed #ced4da;
+}
+
+.result-tag.clickable-tag.matched {
+    border: 1px solid #c3e6cb;
+}
+
+.result-tag.clickable-tag:hover {
+    background: #007bff;
+    color: white;
+    transform: translateY(-1px) scale(1.05);
+    box-shadow: 0 2px 4px rgba(0, 123, 255, 0.3);
+    z-index: 1;
+}
+
+.result-tag.clickable-tag:active {
+    transform: translateY(0) scale(1.02);
+    box-shadow: 0 1px 2px rgba(0, 123, 255, 0.3);
+}
+
+/* Spezielle Hover-Effekte für bereits matched Tags */
+.result-tag.clickable-tag.matched:hover {
+    background: #dc3545;
+    color: white;
+    border-color: #dc3545;
+    transform: translateY(-1px) scale(1.05);
+    box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3);
+}
+
+.result-tag.clickable-tag.matched:hover::after {
+    content: " (entfernen)";
+    font-size: 0.7em;
+    opacity: 0.8;
+}
+
+/* Tooltips für bessere UX */
+.result-tag.clickable-tag:not(.matched):hover::after {
+    content: " (hinzufügen)";
+    font-size: 0.7em;
+    opacity: 0.8;
+}
+
+/* Tags während Inline-Bearbeitung deaktivieren */
+.result-item .edit-view:not([style*="display: none"]) ~ .normal-view .result-tag.clickable-tag {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+/* Erweiterte Hover-Animation für Tags */
+@keyframes tagPulse {
+    0% { transform: translateY(-1px) scale(1.05); }
+    50% { transform: translateY(-2px) scale(1.08); }
+    100% { transform: translateY(-1px) scale(1.05); }
+}
+
+/* Kleiner visueller Hinweis für Klickbarkeit */
+.result-tag.clickable-tag::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 4px;
+    height: 4px;
+    background: #007bff;
+    border-radius: 50%;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.result-tag.clickable-tag.matched::before {
+    background: #28a745;
+}
+
+.result-tag.clickable-tag:hover::before {
+    opacity: 0;
+}
+
+/* Select2 Anpassungen */
+.select2-container--default .select2-selection--multiple {
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+}
+
+.select2-container--default .select2-selection--multiple:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Card Styling */
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    background: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 1.2em;
+    color: #495057;
+}
+
+/* Responsive Anpassungen */
+@media (max-width: 768px) {
+    .tag-item {
+        margin: 2px 4px;
+        padding: 4px 8px;
+        font-size: 0.9em;
+    }
+    
+    .result-item {
+        padding: 10px;
+    }
+}
+
+/* Animation für neue Elemente */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease;
+}
+
+/* No results message */
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: #6c757d;
+    font-style: italic;
+}
+
+.no-results i {
+    font-size: 3em;
+    margin-bottom: 15px;
+    color: #dee2e6;
+}
+
+
+
+/* Meta Info in Results */
+.meta-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.meta-info .badge {
+    font-size: 0.75em;
+}
+
+/* Enhanced Result Items */
+.result-item {
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.result-item:hover {
+    border-left-color: #007bff;
+    transform: translateX(5px);
+}
+
+.result-item .btn-outline-primary {
+    font-size: 0.8em;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.result-item .btn-outline-primary:hover {
+    transform: scale(1.05);
+}
+
+/* Form Styling */
+.form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Enhanced Badge Styling */
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+.badge.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+/* Smooth Transitions */
+* {
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+
+
+/* Status badges in results */
+.badge.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+/* Specific status colors */
+.status-konzept { background-color: #ffc107 !important; color: #000; }
+.status-prototyp { background-color: #17a2b8 !important; }
+.status-entwicklung { background-color: #fd7e14 !important; }
+.status-beta { background-color: #6f42c1 !important; }
+.status-live { background-color: #28a745 !important; }

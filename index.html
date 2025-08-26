@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag-Wolke Demo</title>
+    <!-- Bootstrap für besseres Styling -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Select2 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h1 class="text-center mb-4">Tag-Wolke Demo</h1>
+        
+        <!-- Datenquelle Auswahl -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Datenquelle</h3>
+                <small class="text-muted">Wählen Sie eine Datenquelle aus</small>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <label for="data-source-select" class="form-label">Verfügbare Datenquellen</label>
+                        <select id="data-source-select" class="form-select">
+                            <option value="">Datenquelle laden...</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6 d-flex align-items-end">
+                        <button id="load-data-source" class="btn btn-primary" disabled>
+                            <i class="bi bi-download"></i> Daten laden
+                        </button>
+                    </div>
+                </div>
+                <div id="data-source-info" class="mt-3" style="display: none;">
+                    <div class="alert alert-info">
+                        <strong>Datenquelle geladen:</strong> <span id="current-data-source"></span>
+                        <br>
+                        <strong>Anzahl Einträge:</strong> <span id="data-count"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tag-Wolke -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Tag-Wolke</h3>
+                <small class="text-muted">Klicken Sie auf Tags, um sie zur Suche hinzuzufügen</small>
+            </div>
+            <div class="card-body">
+                <!-- Tag-Filter -->
+                <div class="tag-filter-section mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <label for="tag-filter" class="form-label mb-0">Tags in der Wolke filtern</label>
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" id="dynamic-tag-filter" title="Wenn aktiviert: Tag-Wolke zeigt nur Tags aus den aktuellen Suchergebnissen">
+                            <label class="form-check-label" for="dynamic-tag-filter">
+                                <small>Nur Ergebnis-Tags anzeigen</small>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="tag-filter-input-wrapper">
+                        <input type="text" id="tag-filter" class="form-control" placeholder="Suche...">
+                        <button id="clear-all" class="clear-input-btn" title="Filter und Suche zurücksetzen">
+                            <i class="bi bi-x"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Aktive Tags Anzeige -->
+                <div id="active-tags-display" class="mb-3" style="display: none;">
+                    <label class="form-label fw-bold">Aktive Tags:</label>
+                    <div id="active-tags-list" class="d-flex flex-wrap gap-1">
+                        <!-- Aktive Tags werden hier angezeigt -->
+                    </div>
+                </div>
+                
+                <div id="tag-cloud" class="tag-cloud">
+                    <!-- Tags werden hier dynamisch eingefügt -->
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Ergebnisliste -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>Ergebnisse <span id="result-count" class="badge bg-secondary">0</span></h3>
+                <small class="text-muted">Klicken Sie auf Tags, um sie zur Suche hinzuzufügen oder zu entfernen</small>
+            </div>
+            <div class="card-body">
+                <div id="results" class="results">
+                    <!-- Ergebnisse werden hier angezeigt -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tag-Verwaltung -->
+        <div class="card">
+            <div class="card-header">
+                <h3>Tag-Verwaltung</h3>
+                <small class="text-muted">Neue Einträge erstellen oder Tags zu bestehenden hinzufügen</small>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <label for="label-input" class="form-label">Label eingeben</label>
+                        <input type="text" id="label-input" class="form-control" placeholder="Neues Label oder bestehenden Namen eingeben...">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="tag-input" class="form-label">Tags hinzufügen</label>
+                        <select id="tag-input" class="form-select" multiple="multiple">
+                        </select>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-12">
+                        <button id="add-tags" class="btn btn-primary">
+                            <i class="bi bi-plus-circle"></i> Erstellen / Tags hinzufügen
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery (für Select2) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Select2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>

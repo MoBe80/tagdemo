@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "label": "MIL-STD-461G CE101 conducted emissions, audio frequency currents, power leads",
+    "tags": [
+      "CE",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 2,
+    "label": "MIL-STD-461G CE102 conducted emissions, radio frequency potential, power leads",
+    "tags": [
+      "CE",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 3,
+    "label": "MIL-STD-461G CE102 conducted emissions, radio frequency potential, power leads Parameter: FIGURE CE102-1. CE102 limit (EUT power leads, AC and DC) for all applications",
+    "tags": [
+      "CE",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 4,
+    "label": "MIL-STD-461G CE106 conducted emissions, antenna port",
+    "tags": [
+      "CE",
+      "Surface Ships - L"
+    ]
+  },
+  {
+    "id": 5,
+    "label": "MIL-STD-461G CS101 conducted susceptibility, power leads",
+    "tags": [
+      "CS",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 6,
+    "label": "MIL-STD-461G CS101 conducted susceptibility, power leads Parameter: FIGURE CS101-1. CS101 volltage limit for all applications",
+    "tags": [
+      "CS",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 7,
+    "label": "MIL-STD-461G CS109 conducted susceptibility, structure current",
+    "tags": [
+      "CS",
+      "Surface Ships - L"
+    ]
+  },
+  {
+    "id": 8,
+    "label": "MIL-STD-461G CS114 conducted susceptibility, bulk cable injection",
+    "tags": [
+      "CS",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 9,
+    "label": "MIL-STD-461G CS114 conducted susceptibility, bulk cable injection Parameter: TABLE VI. CS 114 limit curves",
+    "tags": [
+      "CS",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 10,
+    "label": "MIL-STD-461G CS115 conducted susceptibility, bulk cable injection, impulse excitation",
+    "tags": [
+      "CS",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 11,
+    "label": "MIL-STD-461G CS116 conducted susceptibility, damped sinusoidal transients, cables and power",
+    "tags": [
+      "CS",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 12,
+    "label": "MIL-STD-461G CS116 conducted susceptibility, damped sinusoidal transients, cables and power Parameter: FIGURE CS116-2. CS116 limit for all applications",
+    "tags": [
+      "CS",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 13,
+    "label": "MIL-STD-461G CS117 conducted susceptibility, lightning induced transients, cables and power leads Parameter: TABLE VII. CS117 Test and limit levels for multiple stroke and multiple burst lightning tests Internal",
+    "tags": [
+      "CS",
+      "Surface Ships - L"
+    ]
+  },
+  {
+    "id": 14,
+    "label": "MIL-STD-461G CS117 conducted susceptibility, lightning induced transients, cables and power leads Parameter: TABLE VII. CS117 Test and limit levels for multiple stroke and multiple burst lightning tests External",
+    "tags": [
+      "CS",
+      "Surface Ships - L"
+    ]
+  },
+  {
+    "id": 15,
+    "label": "MIL-STD-461G CS118 personnel borne electrostatic discharge Parameter: TABLE VIII. ESD test levels Level 1 - 4",
+    "tags": [
+      "CS",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 16,
+    "label": "MIL-STD-461G RE101 radiated emissions, magnetic field",
+    "tags": [
+      "RE",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 17,
+    "label": "MIL-STD-461G RE102 radiated emissions, electric field",
+    "tags": [
+      "RE",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 18,
+    "label": "MIL-STD-461G RE103 radiated emissions, antenna spurious and harmonic outputs",
+    "tags": [
+      "RE",
+      "Surface Ships - L"
+    ]
+  },
+  {
+    "id": 19,
+    "label": "MIL-STD-461G RS101 radiated susceptibility, magnetic field",
+    "tags": [
+      "RS",
+      "Surface Ships - L"
+    ]
+  },
+  {
+    "id": 20,
+    "label": "MIL-STD-461G RS103 radiated susceptibility, electric field Parameter: TABLE XI. RS103 limits SHIPS (METALLIC) (BELOW DECK)",
+    "tags": [
+      "RS",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 21,
+    "label": "MIL-STD-461G RS103 radiated susceptibility, electric field Parameter: TABLE XI. RS103 limits SUBMARINE (INTERNAL)",
+    "tags": [
+      "RS",
+      "Submarines - A"
+    ]
+  },
+  {
+    "id": 22,
+    "label": "MIL-STD-461G RS103 radiated susceptibility, electric field",
+    "tags": [
+      "RS",
+      "Ground, Army - A"
+    ]
+  },
+  {
+    "id": 23,
+    "label": "MIL-STD-461G RS103 radiated susceptibility, electric field Parameter: TABLE XI. RS103 limits ALL SHIPS (ABOVE DECK &amp; EXPOSED BELOW DECK) AND SUBMARINES (EXTERNAL)",
+    "tags": [
+      "RS",
+      "Surface Ships - A"
+    ]
+  },
+  {
+    "id": 24,
+    "label": "MIL-STD-461G RS105 radiated susceptibility, transient electromagnetic field",
+    "tags": [
+      "RS",
+      "Surface Ships - L"
+    ]
+  }
+]

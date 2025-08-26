@@ -1,0 +1,147 @@
+[
+    { 
+        "id": 1, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 7.1 Extreme Stromversorgung Prüfung bei Normaltemperatur sowie in Zusammenhang mit den Prüfungen: Trockene Wärme, Kälte", 
+        "tags": ["elektrische-prüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 2, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 7.2 Exzessive Bedingungen", 
+        "tags": ["elektrische-prüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 3, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.2 Trockene Wärme 8.2.1 Lagerungsprüfung (tragbare, ausgesetzte und untergetauchte Geräte) 16 h bei +70 °C ± 3 °C gem. IEC 60068-2-2.", 
+        "tags": ["temperaturprüfung", "tragbar", "ausgesetzt", "untergetaucht"] 
+    },
+    { 
+        "id": 4, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, 8.2.2 Funktionsprüfung (tragbare, geschützte und ausgesetzte Geräte) 16 h bei +55 °C ± 3 °C gem. IEC 60068-2-2.", 
+        "tags": ["temperaturprüfung", "tragbar", "ausgesetzt", "geschützt"] 
+    },
+    { 
+        "id": 5, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.3 Feuchte Wärme 8.3.1 Funktionsprüfung (tragbare, geschützte und untergetauchte Geräte) +40°C, 93% rel. LF, 1 Zyklus gem. IEC 60068-2-30, Prüfdauer ca. 24 h", 
+        "tags": ["klimaprüfung", "tragbar", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 6, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.4 Kälte 8.4.1 Lagerungsprüfung (tragbare Geräte) 16 h bei −30 °C ± 3 °C gem. IEC 60068-2-1.", 
+        "tags": ["temperaturprüfung", "tragbar"] 
+    },
+    { 
+        "id": 7, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.4.2.2 Funktionsprüfung (tragbare Geräte) 16 h bei −20 °C ± 3 °C gem. IEC 60068-2-1.", 
+        "tags": ["temperaturprüfung", "tragbar"] 
+    },
+    { 
+        "id": 8, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.4 Kälte, § 8.4.2.4 Funktionsprüfung (geschützte Geräte) 16 h bei −15 °C ± 3 °C gem. IEC 60068-2-1.", 
+        "tags": ["temperaturprüfung", "geschützt"] 
+    },
+    { 
+        "id": 9, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.4.2.6 Funktionsprüfung (ausgesetzte Geräte) 16 h bei −25 °C ± 3 °C gem. IEC 60068-2-1.", 
+        "tags": ["temperaturprüfung", "ausgesetzt"] 
+    },
+    { 
+        "id": 10, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.5 Wärmeschock (tragbare Geräte) 1h bei +70 °C ± 3 °C dann 1 h in Wasser von +25 °C ± 3 °C bis zu einer Tiefe von 100 mm ± 5 mm", 
+        "tags": ["temperaturprüfung", "tragbar"] 
+    },
+    { 
+        "id": 11, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, § 8.6 Fall (tragbare Geräte) 8.6.1 Fall auf eine feste Hartholzoberfläche, sechs Stürze aus 1000 mm ± 10 mm", 
+        "tags": ["fallprüfung", "tragbar"] 
+    },
+    { 
+        "id": 12, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §8.7 Vibration (alle Geräteklassen) Resonanzsuche mit 0,5 Oktaven/min: 2 Hz bis 13,2 Hz: +/- 1 mm, 13,2 Hz bis 100 Hz: 7 m/s² Dann 2 h bei einer Resonanz oder 30 Hz. Prüfdauer insgesamt ca. 8 h. Falls weitere Resonanzen auftreten, muss der Zusatzaufwand extra berechnet werden (+250,-€ pro zusätzlicher Resonanz pro Achse).", 
+        "tags": ["vibrationsprüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 13, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §8.8 Regen und Gischt (ausgesetzte Geräte) starkes Strahlwasser in Anlehnung an IEC 60529 IPX6 mit Betrieb des Geräts während der Prüfung, Prüfdauer: etwa 30 min", 
+        "tags": ["wasserprüfung", "ausgesetzt"] 
+    },
+    { 
+        "id": 14, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §8.9 Eintauchen 8.9.1 Untergetauchte Geräte: 600 kPa (6 bar) für 12 h", 
+        "tags": ["wasserprüfung", "untergetaucht"] 
+    },
+    { 
+        "id": 15, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §8.9 Eintauchen 8.9.2 Tragbare Geräte: 100 kPa (1 bar) für 5 min", 
+        "tags": ["wasserprüfung", "tragbar"] 
+    },
+    { 
+        "id": 16, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §8.9 Eintauchen 8.9.3 Tragbare Geräte (zeitweiliges Eintauchen) in Anlehnung an IEC 60529 IPX7, Tauchtiefe 1m, Prüfdauer: etwa 5 min", 
+        "tags": ["wasserprüfung", "tragbar"] 
+    },
+    { 
+        "id": 17, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §8.12 Korrosion (Salznebel) (alle Geräteklassen) 4 Zyklen zu je 7 Tagen bei 40°C mit 90% bis 95% rel. Feuchte nach 2 h Salznebel gem. IEC 60068-2-52.", 
+        "tags": ["salznebelprüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 18, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §9.2 Leitungsgebundene Störungen (alle Geräteklassen außer tragbar)", 
+        "tags": ["emv-prüfung", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 19, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §9.3 Gehäusestörstrahlung (alle Geräteklassen außer untergetaucht)", 
+        "tags": ["emv-prüfung", "tragbar", "ausgesetzt", "geschützt"] 
+    },
+    { 
+        "id": 20, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.3 Störfestigkeit gegen leitungsgebundene Hochfrequenz-Störung", 
+        "tags": ["emv-prüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 21, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.4 Störfestigkeit gegen Hochfrequenz-Einstrahlung (alle Geräteklassen außer untergetaucht)", 
+        "tags": ["emv-prüfung", "tragbar", "ausgesetzt", "geschützt"] 
+    },
+    { 
+        "id": 22, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.5 Störfestigkeit gegen schnelle Impulsstörungen auf AC-Stromversorgungs-, Signal und Steuerleitungen (alle Geräteklassen außer tragbar)", 
+        "tags": ["emv-prüfung", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 23, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.6 Störfestigkeit gegen Stoßspannungen auf AC-Stromversorgungsleitungen (alle Geräteklassen außer tragbar)", 
+        "tags": ["emv-prüfung", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 24, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.7 Störfestigkeit gegen kurzzeitige Schwankungen der Stromversorgung (alle Geräteklassen außer tragbar)", 
+        "tags": ["emv-prüfung", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 25, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.8 Störfestigkeit gegen Ausfall der Stromversorgung (alle Geräteklassen außer tragbar)", 
+        "tags": ["emv-prüfung", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 26, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §10.9 Störfestigkeit gegen elektrostatische Entladung (alle Geräteklassen außer untergetaucht)", 
+        "tags": ["emv-prüfung", "tragbar", "ausgesetzt", "geschützt"] 
+    },
+    { 
+        "id": 27, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §11.1 Schallgeräusch und Signale (alle Geräteklassen, die für den Einbau in Brücken und Brückennocken vorgesehen sind)", 
+        "tags": ["akustikprüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    },
+    { 
+        "id": 28, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §11.2 Kompassschutzabstand (alle Geräteklassen außer untergetaucht) Die Schutzabstandswerte für Schiffe mit eingeschränktem Fahrbereich gemäß DIN ISO 25862:2013-01 Anhang F werden zusätzlich angegeben.", 
+        "tags": ["emv-prüfung", "tragbar", "ausgesetzt", "geschützt"] 
+    },
+    { 
+        "id": 29, 
+        "label": "DIN EN 60945:2003-07 +BER1:2010-01, §12.1 Schutz gegen unbeabsichtigte Berührung gefährlicher Spannungen in Anlehnung an IEC 60529 IP2X mit gegliedertem Prüffinger", 
+        "tags": ["ip-schutzartprüfung", "tragbar", "ausgesetzt", "untergetaucht", "geschützt"] 
+    }
+]

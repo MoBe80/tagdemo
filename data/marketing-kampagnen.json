@@ -1,0 +1,12 @@
+[
+    { "id": 1, "label": "Social Media Kampagne", "tags": ["digital", "social-media", "facebook", "instagram", "content"] },
+    { "id": 2, "label": "Email Newsletter", "tags": ["email", "newsletter", "automation", "crm", "content"] },
+    { "id": 3, "label": "SEO Optimierung", "tags": ["seo", "content", "google", "keywords", "analytics"] },
+    { "id": 4, "label": "Influencer Marketing", "tags": ["influencer", "social-media", "collaboration", "brand", "reach"] },
+    { "id": 5, "label": "Google Ads Kampagne", "tags": ["google", "ads", "ppc", "keywords", "conversion"] },
+    { "id": 6, "label": "Content Marketing", "tags": ["content", "blog", "storytelling", "brand", "organic"] },
+    { "id": 7, "label": "Video Marketing", "tags": ["video", "youtube", "content", "engagement", "visual"] },
+    { "id": 8, "label": "Webinar Serie", "tags": ["webinar", "education", "lead-generation", "expert", "interactive"] },
+    { "id": 9, "label": "Affiliate Programm", "tags": ["affiliate", "partnership", "commission", "network", "sales"] },
+    { "id": 10, "label": "Retargeting Kampagne", "tags": ["retargeting", "ads", "conversion", "facebook", "google"] }
+]
